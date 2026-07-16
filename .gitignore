@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+
+# Python cache
+.cache/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Docker
+*.tar
+
+# Build
+dist/
+build/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Flink checkpoints
+checkpoints/
+savepoints/
+
+# Temporary files
+temp/
+tmp/
+
+# Git
+.git/
